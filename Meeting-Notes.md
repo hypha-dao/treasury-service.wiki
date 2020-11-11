@@ -1,6 +1,6 @@
 # 11 Nov 2020
 - **4 mins**:  Github Project/Repository structures
-  - [Project board](https://github.com/hypha-dao/treasury-service/projects/1) 
+  - [Project board](https://github.com/orgs/hypha-dao/projects/2) 
   - [treasury-service](https://github.com/hypha-dao/treasury-service)        :  primary service for consolidated history
   - [multichain](https://github.com/hypha-dao/multichain)  :  services for querying various chain dependencies  (just rename hypha-dao/bitcoin?)
   - [accounting-contracts](https://github.com/hypha-dao/accounting-contracts)  :  smart contracts for double-entry accounting
