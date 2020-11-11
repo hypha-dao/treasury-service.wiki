@@ -134,18 +134,18 @@
 Single currency examples from hledger style accounting
 ```
 7/29	illumination 1922 USD (memo)
-		Assets:Hypha Treasury:BTC:Vault #2			-$1,974.74      ; 27d88ba255<snip>
+		Assets:Hypha Treasury:BTC:Vault #2			-$974.74      ; 27d88ba255<snip>
 		Expenses:Seeds Contracts:illumination
 
 6/27	Payment to lisalight231 and loveandlight				
-		Assets:Hypha Treasury:BTC:Vault #2			-$6,020.00	; redemption IDs 12, 19, 20  487d7<snip>
-		Expenses:Ambassadors:lisalight231 			$2,020.00
-		Expenses:Ambassadors:loveandlight			$4,000.00
+		Assets:Hypha Treasury:BTC:Vault #2			-$620.00	; redemption IDs 12, 19, 20  487d7<snip>
+		Expenses:Ambassadors:lisalight231 			$220.00
+		Expenses:Ambassadors:loveandlight			$400.00
 
 7/1	astoryteller first redemption
-		Expenses:Brand Strategy & Activation:astoryteller	$7,000.00	; 
+		Expenses:Brand Strategy & Activation:astoryteller	$700.00	        ; 
 		Assets:Hypha Treasury:BTC:Vault #2			-$100.00	; 24de8cd4364a02ef<snip>
-		Assets:Hypha Treasury:BTC:Vault #2			-$6,900.00 	; 6c77cbb970ebd1<snip>
+		Assets:Hypha Treasury:BTC:Vault #2			-$600.00 	; 6c77cbb970ebd1<snip>
 ```
 
 ## Double-entry Accounting Contracts
